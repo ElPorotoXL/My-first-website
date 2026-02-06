@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <input type="checkbox" id="check-button" class="header-checkbox">
+        <label for="check-button" class="open-nav-button">=</label>
+        <div>
+            <img src="logo.png" alt="Logo" class="logo">
+        </div>
+        <nav class="header_nav">
+            <ul class="header_nav-list">
+                <li class="header_nav-item"><a href="#about" class="header_nav-link">About</a></li>
+                <li class="header_nav-item"><a href="#portfolio" class="header_nav-link">Portfolio</a></li>
+                <li class="header_nav-item"><a href="#contact" class="header_nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="main" id="about">
+        <div class="main_wrapper">
+            <div class="main_img_container">
+                <img src="yo.png" alt="FOTO DE PERFIL" class="main-img" title="uhm, hello">
+            </div>
+            <div class="main_description_container">
+                <h1>Who is Mathi?</h1>
+                <div class="main_text">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora iusto aliquam accusantium minus veniam eos officia, iure impedit, dignissimos quis esse blanditiis inventore magnam obcaecati. Similique veniam eaque aliquid deleniti!</p>
+                    <h2 class="main_skills_title">Skills</h2>
+                    <ul class="main_skills_container">
+                        <div class="skill-bar">
+                            <li class="skill skill-80">80%</li>
+                        </div>
+                        <li class="main-skill">HTML</li>
+                        <div class="skill-bar">
+                            <li class="skill skill-70">70%</li>
+                        </div>
+                        <li class="main-skill">CSS</li>
+                        <div class="skill-bar">
+                            <li class="skill skill-5">5%</li>
+                        </div>
+                        <li class="main-skill">JS</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+    <section class="portfolio" id="portfolio">
+        <h2 class="portfolio_title">Portfolio Section</h2>
+        <div class="portfolio_project-container">
+            <div class="portfolio_project">
+                <h2 class="project-name">Proyect</h2>
+            </div>
+            <div class="portfolio_project">
+                <h2 class="project-name">Proyect</h2>
+            </div>
+            <div class="portfolio_project">
+                <h2 class="project-name">Proyect</h2>
+            </div>
+            <div class="portfolio_project">
+                <h2 class="project-name">Proyect</h2>
+            </div>
+            <div class="portfolio_project">
+                <h2 class="project-name">Proyect</h2>
+            </div>
+            <div class="portfolio_project">
+                <h2 class="project-name">Proyect</h2>
+            </div>
+        </div>
+    </section>
+    <section class="form" id="contact">
+        <form class="form_form">
+            <h2 class="form_title">Contact</h2>
+            <div class="form_input-container">
+                <label>Name
+                    <input class="form_input" type="text" placeholder="John" required>
+                </label>
+                <label>Last name
+                    <input class="form_input" type="text" placeholder="Doe" required>
+                </label>
+                <label class="form_label-email">Email
+                    <input class="form_input" type="email" placeholder="your-email@example.com" required>
+                </label>
+                <label class="form_label-textarea">Message
+                    <textarea class="form_input" rows="5" placeholder="Your message here.." required></textarea>
+                </label>
+                <input class="form_input form_input-button" type="submit">
+            </div>
+        </form>
+    </section>
+    <footer class="footer">
+        <p class="footer_text">Made by-<strong>Mathi</strong></p>
+        <p class="footer_text">All rights deserved.</p>
+    </footer>
+</body>
+</html>
